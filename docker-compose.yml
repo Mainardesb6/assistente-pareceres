@@ -1,0 +1,34 @@
+services:
+  api:
+    build: .
+    image: assistente-pareceres:latest
+    restart: unless-stopped
+    ports:
+      - "${PARECER_PORTA:-8000}:8000"
+    environment:
+      PARECER_CORPUS_DIR: /corpus
+      PARECER_DADOS_DIR: /dados
+      PARECER_WORKERS: "2"
+      # Em 1, semeia o corpus fictício quando o volume está vazio.
+      PARECER_SEED_EXEMPLOS: "${PARECER_SEED_EXEMPLOS:-1}"
+    volumes:
+      # Monte aqui a sua pasta de normas para usar corpus real:
+      #   - ./minhas-normas:/corpus
+      - corpus:/corpus
+      - dados:/dados
+
+  indexar:
+    build: .
+    image: assistente-pareceres:latest
+    profiles: ["tarefas"]
+    environment:
+      PARECER_CORPUS_DIR: /corpus
+      PARECER_DADOS_DIR: /dados
+    volumes:
+      - corpus:/corpus
+      - dados:/dados
+    command: ["indexar"]
+
+volumes:
+  corpus:
+  dados:

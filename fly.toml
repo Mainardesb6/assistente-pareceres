@@ -1,0 +1,53 @@
+# Fly.io — configuracao de implantacao do assistente de consulta normativa.
+#
+#   fly launch --no-deploy --copy-config
+#   fly volumes create corpus --size 1 --region gru
+#   fly volumes create dados --size 1 --region gru
+#   fly deploy
+#
+# Sao dois volumes de proposito: o corpus e entrada (as normas que voce
+# escolheu) e o indice e saida (reconstruivel a qualquer momento). Separa-los
+# deixa claro o que precisa de backup e o que nao precisa.
+#
+# PARECER_SEED_EXEMPLOS=1 copia o corpus ficticio para o volume vazio na
+# primeira subida, para o link responder de imediato. Nesse modo a interface
+# exibe o aviso de corpus de demonstracao. Com normas reais, troque para 0.
+
+app = "assistente-pareceres"
+primary_region = "gru"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  PARECER_CORPUS_DIR = "/corpus"
+  PARECER_DADOS_DIR = "/dados"
+  PARECER_WORKERS = "2"
+  PARECER_SEED_EXEMPLOS = "1"
+
+[[mounts]]
+  source = "corpus"
+  destination = "/corpus"
+
+[[mounts]]
+  source = "dados"
+  destination = "/dados"
+
+[http_service]
+  internal_port = 8000
+  force_https = true
+  auto_stop_machines = "suspend"
+  auto_start_machines = true
+  min_machines_running = 0
+
+  [[http_service.checks]]
+    interval = "30s"
+    timeout = "5s"
+    grace_period = "40s"
+    method = "GET"
+    path = "/saude"
+
+[[vm]]
+  cpu_kind = "shared"
+  cpus = 1
+  memory = "512mb"
