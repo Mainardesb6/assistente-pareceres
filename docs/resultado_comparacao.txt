@@ -1,0 +1,60 @@
+VIÉS DOS CONJUNTOS
+Fração do vocabulário da pergunta que já está no dispositivo-alvo.
+
+conjunto          perguntas   sobreposição média     mín     máx
+----------------------------------------------------------------
+original                 22                0.629   0.000   1.000
+parafraseado             23                0.092   0.000   0.300
+
+RECALL@1
+braço                 original    parafraseado    variação
+----------------------------------------------------------
+lexical                  0.532           0.139      -0.393
+semantico                0.439           0.139      -0.300
+hibrido                  0.439           0.139      -0.300
+vetores                  0.268           0.130      -0.138
+hibrido_vetores          0.359           0.183      -0.176
+
+RECALL@5
+braço                 original    parafraseado    variação
+----------------------------------------------------------
+lexical                  0.891           0.339      -0.552
+semantico                0.845           0.383      -0.463
+hibrido                  0.880           0.383      -0.497
+vetores                  0.584           0.283      -0.301
+hibrido_vetores          0.791           0.365      -0.426
+
+RECALL@10
+braço                 original    parafraseado    variação
+----------------------------------------------------------
+lexical                  0.955           0.446      -0.509
+semantico                0.955           0.489      -0.465
+hibrido                  0.955           0.489      -0.465
+vetores                  0.691           0.283      -0.408
+hibrido_vetores          0.980           0.404      -0.575
+
+MRR
+braço                 original    parafraseado    variação
+----------------------------------------------------------
+lexical                  0.784           0.258      -0.526
+semantico                0.716           0.258      -0.458
+hibrido                  0.739           0.254      -0.484
+vetores                  0.545           0.186      -0.359
+hibrido_vetores          0.670           0.274      -0.397
+
+NDCG@10
+braço                 original    parafraseado    variação
+----------------------------------------------------------
+lexical                  0.824           0.301      -0.522
+semantico                0.771           0.309      -0.462
+hibrido                  0.782           0.307      -0.475
+vetores                  0.520           0.208      -0.312
+hibrido_vetores          0.717           0.295      -0.422
+
+ABSTENÇÃO
+conjunto            falsas  corretas    margem
+----------------------------------------------
+original                 0         2     0.058
+parafraseado            17         4    -0.100
+
+Resultado salvo em dados/comparacao_conjuntos.json
