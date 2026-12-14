@@ -20,7 +20,7 @@ Dockerfile                        imagem multi-stage, usuário não-root, health
 docker/entrypoint.sh              api | indexar | avaliar
 docker-compose.yml                 API + volumes de corpus e dados
 fly.toml                           Fly.io, região gru, dois volumes
-deploy/render.yaml                 Render (mover para a raiz)
+render.yaml                        Render (Blueprint, plano gratuito)
 .github/workflows/ci.yml           lint, testes, pipeline e build da imagem
 .github/workflows/deploy-fly.yml   deploy automático na main
 ```
@@ -67,6 +67,33 @@ fly secrets set PARECER_SEED_EXEMPLOS=0
 Deploys seguintes são automáticos: gere o token com
 `fly tokens create deploy --name github-actions --expiry 8760h` e salve como
 `FLY_API_TOKEN` em *Settings → Secrets and variables → Actions*.
+
+## Render, em três cliques
+
+Caminho mais curto que o Fly.io: *New → Blueprint*, conecta o repositório,
+*Apply*. O `render.yaml` já está na raiz e o `Dockerfile` já existe, então não
+há nada a configurar. Cada push na `main` redistribui sozinho — sem token e sem
+workflow.
+
+O arquivo vem com a configuração **gratuita**, e isso tem consequências que
+valem saber antes de mandar o link para alguém:
+
+| | Grátis | Starter (US$ 7/mês) |
+| --- | --- | --- |
+| Hiberna sem uso | sim, após 15 min sem tráfego | não |
+| Primeira consulta depois | cerca de 1 min acordando | imediata |
+| Disco persistente | não aceita | sim, US$ 0,25/GB ao mês |
+| Arquivos gravados | somem a cada reinício | ficam no disco |
+
+Serviço hibernado não consome as horas gratuitas do mês, então o link de
+demonstração sai de graça mesmo. O incômodo é só o primeiro acesso depois de
+horas parado: quem abrir espera o minuto de partida achando que travou.
+
+A configuração gratuita **não usa disco de propósito**, e não por limitação:
+o índice é reconstruído na carga a partir do corpus que vem no próprio
+repositório, então não há o que persistir. Disco passa a importar quando entram normas reais, que você carrega uma vez e não
+pode perder no reinício — e aí
+já é caso de plano pago, que está comentado no fim do `render.yaml`.
 
 ## Dimensionamento
 

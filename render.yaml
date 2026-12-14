@@ -1,0 +1,69 @@
+# Render — Blueprint do assistente de consulta normativa.
+#
+# Este arquivo ja esta na raiz: em Render > New > Blueprint, basta conectar o
+# repositorio e clicar em Apply. Cada push na main redistribui sozinho, sem
+# token e sem workflow.
+#
+# A configuracao abaixo e a GRATUITA, pensada para o link de demonstracao.
+# Sem disco, de proposito: o indice e reconstruido na carga a partir do corpus
+# que ja vem no repositorio, entao nao ha nada a persistir. O plano gratuito
+# nao aceita disco de qualquer forma.
+#
+# O que esperar do plano gratuito:
+#   - hiberna apos 15 min sem acesso e leva cerca de 1 min para acordar;
+#   - o sistema de arquivos e efemero (some a cada reinicio);
+#   - servico hibernado nao consome as horas gratuitas do mes.
+#
+# Para corpus real e servico sempre ligado, veja o bloco comentado no fim.
+
+services:
+  - type: web
+    name: assistente-pareceres
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    region: oregon
+    plan: free
+    healthCheckPath: /saude
+    envVars:
+      - key: PARECER_CORPUS_DIR
+        value: /corpus
+      - key: PARECER_DADOS_DIR
+        value: /dados
+      - key: PARECER_WORKERS
+        value: "1"
+      # Copia o corpus ficticio e indexa na partida. A interface exibe o aviso
+      # de corpus de demonstracao enquanto isso estiver ligado.
+      - key: PARECER_SEED_EXEMPLOS
+        value: "1"
+
+# ---------------------------------------------------------------------------
+# Versao paga (plano starter, US$ 7/mes por servico): nao hiberna e aceita
+# disco. So vale a pena com corpus real carregado — leis e atos que voce
+# mesmo escolheu, e que precisam sobreviver ao reinicio.
+#
+# Substitua o servico acima por este e, depois do primeiro deploy, carregue o
+# corpus no disco pelo shell da Render e rode a indexacao:
+#
+#     /usr/local/bin/entrypoint.sh indexar
+#
+# services:
+#   - type: web
+#     name: assistente-pareceres
+#     runtime: docker
+#     dockerfilePath: ./Dockerfile
+#     region: oregon
+#     plan: starter
+#     healthCheckPath: /saude
+#     envVars:
+#       - key: PARECER_CORPUS_DIR
+#         value: /dados/corpus
+#       - key: PARECER_DADOS_DIR
+#         value: /dados/indice
+#       - key: PARECER_WORKERS
+#         value: "2"
+#       - key: PARECER_SEED_EXEMPLOS
+#         value: "0"
+#     disk:
+#       name: dados
+#       mountPath: /dados
+#       sizeGB: 1
