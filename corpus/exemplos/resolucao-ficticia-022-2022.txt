@@ -1,0 +1,40 @@
+---
+id: resolucao-ficticia-022-2022
+tipo: resolucao
+numero: 022
+ano: 2022
+esfera: interna
+orgao: Conselho Fictício de Administração
+ementa: Resolução fictícia que define o rol de serviços de natureza continuada do Ente Fictício.
+situacao: vigente
+data_publicacao: 2022-02-28
+ficticia: true
+---
+Art. 1º Esta Resolução fictícia define o rol de serviços de natureza continuada
+do Ente Fictício e disciplina o seu reconhecimento excepcional.
+
+Art. 2º Integram o rol de serviços de natureza continuada:
+I - limpeza, asseio e conservação predial;
+II - vigilância patrimonial, armada ou desarmada;
+III - manutenção predial preventiva e corretiva;
+IV - condução de veículos oficiais;
+V - apoio administrativo e recepção;
+VI - manutenção de elevadores e plataformas elevatórias;
+VII - serviços de tecnologia da informação com suporte continuado.
+§ 1º Serviço não relacionado neste artigo poderá ser reconhecido como de
+natureza continuada, em caráter excepcional, mediante processo instruído com
+justificativa técnica da unidade demandante e manifestação da área
+administrativa.
+§ 2º Os reconhecimentos excepcionais concedidos no exercício serão consolidados
+anualmente e submetidos ao Conselho Fictício até 31 de março do exercício
+seguinte.
+§ 3º O reconhecimento excepcional não dispensa a demonstração de vantajosidade
+a cada prorrogação.
+
+Art. 3º Compete à área administrativa manter registro atualizado dos contratos
+de natureza continuada, com indicação de vigência, valor e situação.
+
+Art. 4º Os processos de reconhecimento excepcional deverão conter:
+I - descrição do serviço e da necessidade permanente que o justifica;
+II - estimativa de impacto orçamentário plurianual;
+III - análise de alternativas à contratação continuada.

@@ -1,0 +1,44 @@
+---
+id: decreto-ficticio-500-2021
+tipo: decreto
+numero: 500
+ano: 2021
+esfera: ficticia
+ementa: Decreto fictício que regulamenta a Lei fictícia nº 1.000/2020 quanto a serviços contínuos.
+situacao: vigente
+data_publicacao: 2021-08-15
+ficticia: true
+---
+Art. 1º Este Decreto fictício regulamenta a Lei fictícia nº 1.000/2020 quanto à
+contratação de serviços de natureza continuada e não possui valor jurídico.
+
+Art. 2º O pedido de repactuação será instruído com:
+I - cópia do instrumento coletivo de trabalho que fundamenta o pedido;
+II - planilha de custos e formação de preços anterior e proposta, com destaque
+para os itens alterados;
+III - demonstrativo do impacto financeiro mensal e anual;
+IV - declaração de que não houve alteração nos itens não relacionados à mão de
+obra.
+§ 1º A ausência de qualquer dos documentos previstos nos incisos deste artigo
+enseja diligência para complementação, em prazo não inferior a 5 (cinco) dias
+úteis.
+§ 2º A repactuação não alcança itens de custo cuja variação decorra de
+ineficiência do contratado.
+
+Art. 3º O efeito financeiro da repactuação retroage à data do fato gerador
+previsto no instrumento coletivo, ainda que o pedido seja formalizado
+posteriormente, desde que observado o disposto no § 3º do art. 11 da Lei
+fictícia nº 1.000/2020.
+
+Art. 4º A prorrogação de contrato de serviço contínuo será instruída com:
+I - pesquisa de preços que demonstre a vantajosidade da manutenção do ajuste;
+II - manifestação do fiscal sobre a qualidade da execução no período;
+III - informação sobre a existência de sanções aplicadas ao contratado;
+IV - reserva orçamentária para o novo período.
+Parágrafo único. A pesquisa de preços poderá ser dispensada quando o contrato
+decorrer de ata de registro de preços ainda vigente, hipótese em que se
+aproveitará a instrução do procedimento original.
+
+Art. 5º O reconhecimento de serviço como de natureza continuada, para os fins
+do art. 2º, inciso I, da Lei fictícia nº 1.000/2020, caberá à autoridade máxima
+do órgão, mediante justificativa que demonstre a necessidade permanente.

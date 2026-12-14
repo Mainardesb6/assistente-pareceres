@@ -1,0 +1,197 @@
+{
+  "descricao": "Conjunto parafraseado sobre o mesmo corpus ficticio. As perguntas evitam deliberadamente o vocabulario das normas - nada de 'repactuacao', 'prorrogacao', 'acrescimo', 'vigencia', 'natureza continuada', 'dedicacao exclusiva', 'reequilibrio' - e usam a linguagem de quem tem a duvida mas nao leu o texto legal. Serve para medir o braco semantico em condicao honesta: no conjunto original, escrito lendo as normas, o BM25 leva vantagem por construcao.",
+  "corpus": "corpus/exemplos",
+  "itens": [
+    {
+      "id": "q01",
+      "pergunta": "Por quanto tempo vale um contrato de servico que o orgao precisa o ano inteiro, logo que ele e assinado?",
+      "dispositivos": ["lei-ficticia-1000-2020:art_10"],
+      "referencia": "Ate 12 meses."
+    },
+    {
+      "id": "q02",
+      "pergunta": "Tem um teto de quantos anos esse ajuste pode durar somando todas as renovacoes?",
+      "dispositivos": ["lei-ficticia-1000-2020:art_10:p_2"],
+      "referencia": "10 anos."
+    },
+    {
+      "id": "q03",
+      "pergunta": "O que o chefe tem que declarar no processo antes de esticar o ajuste por mais um periodo?",
+      "dispositivos": [
+        "lei-ficticia-1000-2020:art_10:p_1",
+        "lei-ficticia-1000-2020:art_10:p_1:inc_i",
+        "lei-ficticia-1000-2020:art_10:p_1:inc_ii",
+        "lei-ficticia-1000-2020:art_10:p_1:inc_iii"
+      ],
+      "referencia": "Preco ainda vantajoso, execucao satisfatoria e dinheiro no orcamento."
+    },
+    {
+      "id": "q04",
+      "pergunta": "Com quanto tempo de folga eu aviso a empresa que quero continuar com ela?",
+      "dispositivos": ["lei-ficticia-1000-2020:art_10:p_3"],
+      "referencia": "90 dias antes do fim."
+    },
+    {
+      "id": "q05",
+      "pergunta": "O sindicato fechou acordo novo e os salarios subiram. A empresa pode pedir para receber mais?",
+      "dispositivos": ["lei-ficticia-1000-2020:art_11"],
+      "referencia": "Sim, quando o novo instrumento coletivo altera custo de pessoal."
+    },
+    {
+      "id": "q06",
+      "pergunta": "Quanto tempo a empresa precisa esperar antes do primeiro pedido desse tipo?",
+      "dispositivos": ["lei-ficticia-1000-2020:art_11:p_2"],
+      "referencia": "Um ano contado do orcamento da proposta."
+    },
+    {
+      "id": "q07",
+      "pergunta": "A empresa assinou a renovacao sem reclamar de nada. Depois ela ainda pode cobrar a diferenca?",
+      "dispositivos": ["lei-ficticia-1000-2020:art_11:p_3"],
+      "referencia": "Nao, salvo previsao contratual: ha preclusao logica."
+    },
+    {
+      "id": "q08",
+      "pergunta": "Que papeis a empresa precisa juntar quando faz esse pedido de aumento por causa de salario?",
+      "dispositivos": [
+        "decreto-ficticio-500-2021:art_2",
+        "decreto-ficticio-500-2021:art_2:inc_i",
+        "decreto-ficticio-500-2021:art_2:inc_ii",
+        "decreto-ficticio-500-2021:art_2:inc_iii",
+        "decreto-ficticio-500-2021:art_2:inc_iv"
+      ],
+      "referencia": "Acordo do sindicato, planilhas antes e depois, impacto financeiro e declaracao."
+    },
+    {
+      "id": "q09",
+      "pergunta": "O pagamento a mais comeca a valer da data do pedido ou de quando os salarios subiram?",
+      "dispositivos": ["decreto-ficticio-500-2021:art_3"],
+      "referencia": "Retroage ao fato gerador do acordo coletivo."
+    },
+    {
+      "id": "q10",
+      "pergunta": "Chegou o pedido faltando um papel. Devolvo negando ou peco para completar?",
+      "dispositivos": ["decreto-ficticio-500-2021:art_2:p_1"],
+      "referencia": "Pede-se complementacao, com prazo minimo de 5 dias uteis."
+    },
+    {
+      "id": "q11",
+      "pergunta": "A empresa diz que tudo ficou mais caro no mercado. Isso ja basta para eu pagar mais?",
+      "dispositivos": ["lei-ficticia-1000-2020:art_12:p_unico"],
+      "referencia": "Nao, se a oscilacao era previsivel na proposta."
+    },
+    {
+      "id": "q12",
+      "pergunta": "Preciso de mais material do que foi contratado. Quanto posso aumentar sem licitar de novo?",
+      "dispositivos": ["lei-ficticia-1000-2020:art_13"],
+      "referencia": "Ate 25% do valor atualizado."
+    },
+    {
+      "id": "q13",
+      "pergunta": "Essa margem e maior quando a obra e de consertar um predio que ja existe?",
+      "dispositivos": ["lei-ficticia-1000-2020:art_13:p_1"],
+      "referencia": "Sim, 50% no caso de reforma."
+    },
+    {
+      "id": "q14",
+      "pergunta": "Quero cortar uma parte grande do que foi contratado. Posso decidir sozinho?",
+      "dispositivos": ["lei-ficticia-1000-2020:art_13:p_2"],
+      "referencia": "Acima do limite, so com acordo entre as partes."
+    },
+    {
+      "id": "q15",
+      "pergunta": "Todo mes, o que a pessoa que acompanha o ajuste tem que conferir sobre o pessoal da empresa?",
+      "dispositivos": ["lei-ficticia-1000-2020:art_20:p_1"],
+      "referencia": "Pagamento de salarios e recolhimento de previdencia e fundo de garantia."
+    },
+    {
+      "id": "q16",
+      "pergunta": "Avisei a empresa que ela nao pagou o pessoal. Quanto tempo dou para ela resolver?",
+      "dispositivos": ["lei-ficticia-1000-2020:art_20:p_2"],
+      "referencia": "10 dias uteis."
+    },
+    {
+      "id": "q17",
+      "pergunta": "A empresa nao pagou os funcionarios. Posso segurar o dinheiro da nota dela?",
+      "dispositivos": [
+        "lei-ficticia-1000-2020:art_20:p_3",
+        "acordao-ficticio-99-2023:art_3"
+      ],
+      "referencia": "Sim, limitado ao valor devido e apos aviso formal."
+    },
+    {
+      "id": "q18",
+      "pergunta": "A empresa simplesmente nao entregou o combinado. O que o orgao pode fazer contra ela?",
+      "dispositivos": [
+        "lei-ficticia-1000-2020:art_21",
+        "lei-ficticia-1000-2020:art_21:inc_i",
+        "lei-ficticia-1000-2020:art_21:inc_ii",
+        "lei-ficticia-1000-2020:art_21:inc_iii",
+        "lei-ficticia-1000-2020:art_21:inc_iv"
+      ],
+      "referencia": "Advertencia, multa, impedimento de licitar e inidoneidade."
+    },
+    {
+      "id": "q19",
+      "pergunta": "Quais tarefas do dia a dia ja estao na lista das que o orgao contrata de forma permanente?",
+      "dispositivos": [
+        "resolucao-ficticia-022-2022:art_2",
+        "resolucao-ficticia-022-2022:art_2:inc_i",
+        "resolucao-ficticia-022-2022:art_2:inc_ii",
+        "resolucao-ficticia-022-2022:art_2:inc_iii"
+      ],
+      "referencia": "Limpeza, vigilancia, manutencao, motorista, apoio, elevadores e TI."
+    },
+    {
+      "id": "q20",
+      "pergunta": "Minha demanda nao esta nessa lista. Tem como incluir mesmo assim?",
+      "dispositivos": ["resolucao-ficticia-022-2022:art_2:p_1"],
+      "referencia": "Sim, em carater excepcional, com justificativa tecnica."
+    },
+    {
+      "id": "q21",
+      "pergunta": "Em que mes eu tenho que levar ao colegiado o apanhado do que foi autorizado fora da lista?",
+      "dispositivos": ["resolucao-ficticia-022-2022:art_2:p_2"],
+      "referencia": "Ate 31 de marco do ano seguinte."
+    },
+    {
+      "id": "q22",
+      "pergunta": "O ajuste nasceu de uma ata que ainda esta valendo. Preciso cotar preco de novo para continuar?",
+      "dispositivos": ["decreto-ficticio-500-2021:art_4:p_unico"],
+      "referencia": "Pode ser dispensada enquanto a ata estiver vigente."
+    },
+    {
+      "id": "q23",
+      "pergunta": "Antes de seguir com a mesma empresa, devo olhar se ela ja deixou de pagar gente antes?",
+      "dispositivos": ["acordao-ficticio-99-2023:art_4"],
+      "referencia": "Sim: o historico de inadimplemento entra na avaliacao."
+    },
+    {
+      "id": "q24",
+      "pergunta": "Quanto o governo cobra de tributo em cima do papel que a empresa emite pelo trabalho feito?",
+      "dispositivos": [],
+      "fora_do_corpus": true,
+      "referencia": "Materia tributaria, ausente do corpus."
+    },
+    {
+      "id": "q25",
+      "pergunta": "Como eu descubro se a empresa tem saude financeira para aguentar o compromisso?",
+      "dispositivos": [],
+      "fora_do_corpus": true,
+      "referencia": "Habilitacao economico-financeira, ausente do corpus."
+    },
+    {
+      "id": "q26",
+      "pergunta": "Quem decide o cardapio servido no refeitorio dos estudantes?",
+      "dispositivos": [],
+      "fora_do_corpus": true,
+      "referencia": "Assunto inexistente no corpus."
+    },
+    {
+      "id": "q27",
+      "pergunta": "De quanto em quanto tempo os extintores precisam ser recarregados?",
+      "dispositivos": [],
+      "fora_do_corpus": true,
+      "referencia": "Assunto inexistente no corpus."
+    }
+  ]
+}

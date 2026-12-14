@@ -1,0 +1,35 @@
+---
+id: acordao-ficticio-99-2023
+tipo: acordao
+numero: 99
+ano: 2023
+esfera: ficticia
+orgao: Tribunal Fictício de Contas
+ementa: Acórdão fictício com determinações sobre fiscalização de contratos com dedicação exclusiva de mão de obra.
+situacao: vigente
+data_publicacao: 2023-05-18
+ficticia: true
+---
+Art. 1º Este Acórdão fictício consolida determinações a respeito da
+fiscalização de contratos com dedicação exclusiva de mão de obra e não possui
+valor jurídico.
+
+Art. 2º Determina-se ao órgão jurisdicionado que:
+I - mantenha planilha mensal de conferência da documentação trabalhista
+apresentada pelas contratadas, com registro de pendências e de sua solução;
+II - condicione o pagamento da fatura à comprovação do recolhimento das
+obrigações do mês anterior;
+III - formalize a notificação da contratada em caso de atraso salarial, no
+prazo de 5 (cinco) dias úteis contados da ciência do fato;
+IV - comunique ao órgão de controle interno os casos de inadimplemento
+reiterado.
+
+Art. 3º A retenção de pagamento, quando cabível, limita-se ao valor da
+obrigação inadimplida e deve ser precedida de notificação, assegurado o
+contraditório.
+Parágrafo único. A retenção não substitui a aplicação das sanções contratuais
+cabíveis nem afasta o dever de apurar responsabilidade.
+
+Art. 4º Recomenda-se que o órgão avalie, antes de cada prorrogação, o histórico
+de inadimplemento trabalhista da contratada, hipótese em que a ausência de
+vantajosidade pode decorrer do risco assumido e não apenas do preço.

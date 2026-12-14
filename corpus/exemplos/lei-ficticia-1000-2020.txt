@@ -1,0 +1,94 @@
+---
+id: lei-ficticia-1000-2020
+tipo: lei
+numero: 1.000
+ano: 2020
+esfera: ficticia
+ementa: Norma fictícia sobre contratações do Ente Fictício, criada para demonstração técnica.
+situacao: vigente
+data_publicacao: 2020-03-10
+ficticia: true
+---
+TÍTULO I
+DISPOSIÇÕES PRELIMINARES
+
+Art. 1º Esta Lei fictícia estabelece regras de contratação no âmbito do Ente
+Fictício e não possui qualquer valor jurídico, destinando-se exclusivamente a
+demonstrar o funcionamento de um sistema de consulta normativa.
+
+Art. 2º Para os fins desta Lei fictícia, considera-se:
+I - serviço de natureza continuada: aquele cuja interrupção comprometa a
+continuidade das atividades do órgão, cuja contratação se estenda por mais de
+um exercício financeiro;
+II - serviço com dedicação exclusiva de mão de obra: aquele em que o modelo de
+execução exige alocação de empregados do contratado nas dependências do órgão,
+em postos de trabalho definidos;
+III - repactuação: forma de alteração do valor do contrato destinada a adequar
+os preços aos novos custos de mão de obra decorrentes de convenção, acordo ou
+dissídio coletivo de trabalho;
+IV - reequilíbrio econômico-financeiro: recomposição destinada a restabelecer a
+relação original entre encargos e retribuição, diante de fato imprevisível ou
+previsível de consequências incalculáveis.
+
+TÍTULO II
+DA VIGÊNCIA E DAS ALTERAÇÕES
+
+Art. 10. Os contratos de serviços de natureza continuada terão vigência
+inicial de até 12 (doze) meses.
+§ 1º A vigência poderá ser prorrogada sucessivamente, mediante termo aditivo,
+desde que a autoridade competente ateste, nos autos, que:
+I - os preços permanecem vantajosos para a Administração;
+II - a execução vem ocorrendo de forma satisfatória;
+III - há disponibilidade orçamentária para o período.
+§ 2º O prazo total, incluídas as prorrogações, não excederá 10 (dez) anos.
+§ 3º A manifestação de interesse na prorrogação será formalizada com
+antecedência mínima de 90 (noventa) dias do termo final da vigência.
+
+Art. 11. O contratado poderá requerer repactuação quando houver novo
+instrumento coletivo de trabalho que altere os custos de mão de obra.
+§ 1º A repactuação será precedida de demonstração analítica da variação dos
+custos, por meio de planilha, e terá como marco inicial a data do fato gerador.
+§ 2º O interregno mínimo de 1 (um) ano para a primeira repactuação conta-se da
+data do orçamento a que a proposta se referir.
+§ 3º O direito à repactuação deve ser exercido antes da prorrogação seguinte,
+sob pena de preclusão lógica, ressalvada previsão contratual em contrário.
+§ 4º (Revogado) [[revogado em 2023-06-30]]
+
+Art. 12. O reequilíbrio econômico-financeiro depende de requerimento
+fundamentado do interessado, instruído com documentos que comprovem o fato
+alegado e seu efeito sobre a execução contratual.
+Parágrafo único. A simples variação de preços de mercado, previsível na data da
+proposta, não autoriza o reequilíbrio.
+
+Art. 13. A Administração poderá promover acréscimos ou supressões no objeto
+contratado até o limite de 25% (vinte e cinco por cento) do valor atualizado do
+contrato.
+§ 1º Tratando-se de reforma de edifício, o limite para acréscimo será de 50%
+(cinquenta por cento).
+§ 2º As supressões que excedam o limite previsto no caput dependem de acordo
+entre as partes.
+
+Art. 14. (Revogado)
+
+TÍTULO III
+DA FISCALIZAÇÃO E DAS SANÇÕES
+
+Art. 20. A execução do contrato será acompanhada por fiscal formalmente
+designado, a quem compete registrar as ocorrências e determinar a regularização
+das falhas observadas.
+§ 1º Nos contratos com dedicação exclusiva de mão de obra, o fiscal verificará
+mensalmente a comprovação do pagamento de salários e do recolhimento das
+contribuições previdenciárias e do fundo de garantia.
+§ 2º Constatado inadimplemento de obrigação trabalhista, a Administração
+notificará o contratado para regularização em até 10 (dez) dias úteis.
+§ 3º Persistindo o inadimplemento, poderá ser retido o pagamento da fatura
+correspondente, na extensão da obrigação não cumprida.
+
+Art. 21. Pela inexecução total ou parcial do contrato, poderão ser aplicadas as
+seguintes sanções:
+I - advertência;
+II - multa;
+III - impedimento de licitar e contratar;
+IV - declaração de inidoneidade.
+Parágrafo único. A aplicação de qualquer sanção será precedida de processo
+administrativo que assegure o contraditório e a ampla defesa.

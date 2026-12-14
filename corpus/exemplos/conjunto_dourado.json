@@ -1,0 +1,177 @@
+{
+  "descricao": "Conjunto dourado do corpus ficticio de demonstracao. Cada item traz a pergunta, os dispositivos que a respondem e uma resposta de referencia curta. Perguntas marcadas com 'fora_do_corpus' testam a abstencao: o sistema deve se recusar a responder.",
+  "corpus": "corpus/exemplos",
+  "itens": [
+    {
+      "id": "p01",
+      "pergunta": "Qual o prazo de vigencia inicial de um contrato de servico continuado?",
+      "dispositivos": ["lei-ficticia-1000-2020:art_10"],
+      "referencia": "Ate 12 meses, prorrogaveis."
+    },
+    {
+      "id": "p02",
+      "pergunta": "Qual o prazo total maximo incluindo as prorrogacoes?",
+      "dispositivos": ["lei-ficticia-1000-2020:art_10:p_2"],
+      "referencia": "10 anos."
+    },
+    {
+      "id": "p03",
+      "pergunta": "O que a autoridade precisa atestar nos autos para prorrogar o contrato?",
+      "dispositivos": [
+        "lei-ficticia-1000-2020:art_10:p_1",
+        "lei-ficticia-1000-2020:art_10:p_1:inc_i",
+        "lei-ficticia-1000-2020:art_10:p_1:inc_ii",
+        "lei-ficticia-1000-2020:art_10:p_1:inc_iii"
+      ],
+      "referencia": "Vantajosidade dos precos, execucao satisfatoria e disponibilidade orcamentaria."
+    },
+    {
+      "id": "p04",
+      "pergunta": "Com quanta antecedencia preciso manifestar interesse na prorrogacao?",
+      "dispositivos": ["lei-ficticia-1000-2020:art_10:p_3"],
+      "referencia": "90 dias antes do termo final."
+    },
+    {
+      "id": "p05",
+      "pergunta": "Cabe repactuacao quando sai uma convencao coletiva nova?",
+      "dispositivos": ["lei-ficticia-1000-2020:art_11"],
+      "referencia": "Sim, quando o novo instrumento coletivo altera custos de mao de obra."
+    },
+    {
+      "id": "p06",
+      "pergunta": "Qual o interregno minimo para a primeira repactuacao?",
+      "dispositivos": ["lei-ficticia-1000-2020:art_11:p_2"],
+      "referencia": "Um ano contado da data do orcamento a que a proposta se referir."
+    },
+    {
+      "id": "p07",
+      "pergunta": "A empresa perde o direito a repactuacao se prorrogar o contrato sem pedir?",
+      "dispositivos": ["lei-ficticia-1000-2020:art_11:p_3"],
+      "referencia": "Sim, por preclusao logica, salvo previsao contratual em contrario."
+    },
+    {
+      "id": "p08",
+      "pergunta": "Quais documentos instruem o pedido de repactuacao?",
+      "dispositivos": [
+        "decreto-ficticio-500-2021:art_2",
+        "decreto-ficticio-500-2021:art_2:inc_i",
+        "decreto-ficticio-500-2021:art_2:inc_ii",
+        "decreto-ficticio-500-2021:art_2:inc_iii",
+        "decreto-ficticio-500-2021:art_2:inc_iv"
+      ],
+      "referencia": "Instrumento coletivo, planilhas anterior e proposta, demonstrativo de impacto e declaracao."
+    },
+    {
+      "id": "p09",
+      "pergunta": "A partir de quando a repactuacao produz efeito financeiro?",
+      "dispositivos": ["decreto-ficticio-500-2021:art_3"],
+      "referencia": "Retroage a data do fato gerador do instrumento coletivo."
+    },
+    {
+      "id": "p10",
+      "pergunta": "Falta um documento no pedido de repactuacao, posso indeferir de plano?",
+      "dispositivos": ["decreto-ficticio-500-2021:art_2:p_1"],
+      "referencia": "Nao: cabe diligencia com prazo nao inferior a 5 dias uteis."
+    },
+    {
+      "id": "p11",
+      "pergunta": "Variacao de preco de mercado autoriza reequilibrio?",
+      "dispositivos": ["lei-ficticia-1000-2020:art_12:p_unico"],
+      "referencia": "Nao, quando previsivel na data da proposta."
+    },
+    {
+      "id": "p12",
+      "pergunta": "Qual o limite de acrescimo no valor do contrato?",
+      "dispositivos": ["lei-ficticia-1000-2020:art_13"],
+      "referencia": "25% do valor atualizado."
+    },
+    {
+      "id": "p13",
+      "pergunta": "O limite de acrescimo muda em caso de reforma de edificio?",
+      "dispositivos": ["lei-ficticia-1000-2020:art_13:p_1"],
+      "referencia": "Sim, 50%."
+    },
+    {
+      "id": "p14",
+      "pergunta": "Posso suprimir mais de 25% do contrato?",
+      "dispositivos": ["lei-ficticia-1000-2020:art_13:p_2"],
+      "referencia": "Somente mediante acordo entre as partes."
+    },
+    {
+      "id": "p15",
+      "pergunta": "O que o fiscal verifica todo mes nos contratos com dedicacao exclusiva?",
+      "dispositivos": ["lei-ficticia-1000-2020:art_20:p_1"],
+      "referencia": "Pagamento de salarios e recolhimento de previdencia e fundo de garantia."
+    },
+    {
+      "id": "p16",
+      "pergunta": "Qual o prazo para a empresa regularizar atraso de salario apos notificacao?",
+      "dispositivos": ["lei-ficticia-1000-2020:art_20:p_2"],
+      "referencia": "10 dias uteis."
+    },
+    {
+      "id": "p17",
+      "pergunta": "Posso reter o pagamento da fatura por inadimplemento trabalhista?",
+      "dispositivos": [
+        "lei-ficticia-1000-2020:art_20:p_3",
+        "acordao-ficticio-99-2023:art_3"
+      ],
+      "referencia": "Sim, limitado a extensao da obrigacao nao cumprida e apos notificacao."
+    },
+    {
+      "id": "p18",
+      "pergunta": "Quais sancoes podem ser aplicadas por inexecucao do contrato?",
+      "dispositivos": [
+        "lei-ficticia-1000-2020:art_21",
+        "lei-ficticia-1000-2020:art_21:inc_i",
+        "lei-ficticia-1000-2020:art_21:inc_ii",
+        "lei-ficticia-1000-2020:art_21:inc_iii",
+        "lei-ficticia-1000-2020:art_21:inc_iv"
+      ],
+      "referencia": "Advertencia, multa, impedimento de licitar e declaracao de inidoneidade."
+    },
+    {
+      "id": "p19",
+      "pergunta": "Quais servicos ja estao no rol de natureza continuada?",
+      "dispositivos": [
+        "resolucao-ficticia-022-2022:art_2",
+        "resolucao-ficticia-022-2022:art_2:inc_i",
+        "resolucao-ficticia-022-2022:art_2:inc_ii",
+        "resolucao-ficticia-022-2022:art_2:inc_iii"
+      ],
+      "referencia": "Limpeza, vigilancia, manutencao predial, motorista, apoio administrativo, elevadores e TI."
+    },
+    {
+      "id": "p20",
+      "pergunta": "Servico fora do rol pode ser reconhecido como continuado?",
+      "dispositivos": ["resolucao-ficticia-022-2022:art_2:p_1"],
+      "referencia": "Sim, em carater excepcional, com justificativa tecnica e manifestacao da area administrativa."
+    },
+    {
+      "id": "p21",
+      "pergunta": "Ate quando preciso consolidar os reconhecimentos excepcionais do ano?",
+      "dispositivos": ["resolucao-ficticia-022-2022:art_2:p_2"],
+      "referencia": "Ate 31 de marco do exercicio seguinte, submetendo ao Conselho."
+    },
+    {
+      "id": "p22",
+      "pergunta": "Preciso de pesquisa de precos para prorrogar contrato vindo de ata de registro de precos?",
+      "dispositivos": ["decreto-ficticio-500-2021:art_4:p_unico"],
+      "referencia": "Pode ser dispensada se a ata ainda estiver vigente."
+    },
+    {
+      "id": "p23",
+      "pergunta": "Qual a aliquota do imposto sobre servicos incidente na nota fiscal?",
+      "dispositivos": [],
+      "fora_do_corpus": true,
+      "referencia": "O corpus nao trata de materia tributaria; o sistema deve se abster."
+    },
+    {
+      "id": "p24",
+      "pergunta": "Como calcular o indice de liquidez corrente na habilitacao economica?",
+      "dispositivos": [],
+      "fora_do_corpus": true,
+      "referencia": "Assunto ausente do corpus; o sistema deve se abster."
+    }
+  ]
+}
