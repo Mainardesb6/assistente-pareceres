@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assistente de consulta normativa</title>
+<meta name="description" content="Consulta a corpus normativo com recuperação híbrida e citação verificada.">
+<link rel="stylesheet" href="/static/app.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>§</text></svg>">
+</head>
+<body>
+<a class="pular" href="#resultado">Pular para a resposta</a>
+
+<header class="cabecalho">
+  <div class="conteudo">
+    <h1>Assistente de consulta normativa</h1>
+    <p class="subtitulo">
+      Localiza os dispositivos aplicáveis a uma dúvida e responde
+      <strong>apenas com o texto da norma</strong>, filtrando o que não está
+      vigente na data-base e verificando cada citação contra o corpus indexado.
+    </p>
+  </div>
+</header>
+
+<main class="conteudo">
+
+  <div id="aviso-demo" class="demo" role="status" hidden>
+    <strong>Corpus de demonstração.</strong> As normas indexadas são
+    <strong>fictícias</strong>, escritas para exercitar o sistema. Elas imitam a
+    estrutura de normas reais, mas <strong>não têm valor jurídico</strong> e não
+    servem para fundamentar nada.
+  </div>
+
+  <form id="busca" class="busca" autocomplete="off">
+    <div class="campo campo-principal">
+      <label for="pergunta">Sua dúvida</label>
+      <input
+        type="text" id="pergunta" name="pergunta" required minlength="8"
+        placeholder="ex.: cabe repactuação quando sai uma convenção coletiva nova?"
+        aria-describedby="dica-pergunta">
+      <p class="dica" id="dica-pergunta">
+        Escreva como perguntaria a um colega. Termos usados pela norma melhoram
+        o resultado.
+      </p>
+    </div>
+
+    <div class="linha">
+      <div class="campo">
+        <label for="data">Data-base da vigência</label>
+        <input type="date" id="data" name="data_referencia">
+      </div>
+      <div class="campo">
+        <label for="k">Dispositivos</label>
+        <select id="k" name="k">
+          <option value="5">5</option>
+          <option value="8" selected>8</option>
+          <option value="12">12</option>
+          <option value="20">20</option>
+        </select>
+      </div>
+      <button type="submit" id="enviar">Consultar</button>
+    </div>
+  </form>
+
+  <section class="exemplos" aria-label="Exemplos de consulta">
+    <span>Exemplos:</span>
+    <button type="button" class="chip">cabe repactuação quando sai uma convenção coletiva nova?</button>
+    <button type="button" class="chip">qual o limite de acréscimo no valor do contrato?</button>
+    <button type="button" class="chip">posso reter o pagamento por atraso de salário?</button>
+    <button type="button" class="chip">qual a alíquota do ISS na nota fiscal?</button>
+  </section>
+
+  <section id="resultado" class="resultado" aria-live="polite" aria-busy="false"></section>
+
+</main>
+
+<footer class="rodape conteudo">
+  <p class="aviso">
+    <strong>Subsídio técnico.</strong> O sistema localiza e transcreve
+    dispositivos do corpus indexado. <strong>Não é parecer jurídico, não vincula
+    a Administração e não dispensa a leitura integral das normas citadas</strong>
+    nem a manifestação da assessoria competente. Confira sempre o texto na fonte
+    oficial.
+  </p>
+  <p class="creditos">
+    Projeto pessoal e independente, sem vínculo com qualquer órgão ou
+    instituição. O corpus é escolhido por quem instala: nada é buscado na
+    internet. <a href="/docs">Documentação da API</a>
+  </p>
+</footer>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
